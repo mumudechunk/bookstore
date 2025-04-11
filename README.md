@@ -1,4 +1,4 @@
-# askmybook
+# VulkanTutorialQT
 Test, Android 14 support + Fullscreen and Hide Navigation Bar
 
 Releases:
